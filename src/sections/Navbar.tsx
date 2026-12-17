@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { drawing } from "../lib/drawings";
 
 type TopNavLinkProps = {
@@ -26,6 +27,8 @@ const topNavLinks: TopNavLinkProps[] = [
 ];
 
 export function Navbar() {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
   return (
     <div className="w-full flex md:p-6 pointer-events-none fixed left-0 top-0 z-100 [display:flex] [width:100%] justify-center p-4 min-[768px]:p-6">
       <nav
@@ -37,7 +40,7 @@ export function Navbar() {
         <div className="flex items-center [display:flex] shrink-0 [align-items:center]">
           <a
             className="flex items-center gap-2 group [display:flex] [align-items:center] [gap:0.5rem]"
-            aria-label="FAIZAN — Home"
+            aria-label="Faizan Service — Home"
             href="#home"
           >
             <picture className="contents">
@@ -47,8 +50,8 @@ export function Navbar() {
                 sizes="32px"
               />
               <img
-                src="https://c.animaapp.com/G0RbcNMVWNijjyBLyloJQQ/assets/logo.png"
-                alt="FAIZAN logo"
+                src="/src/assets/faizan-service-logo.svg"
+                alt="Faizan Service logo"
                 className="duration-300 group-hover:scale-110 object-contain [transition-property:transform] ease-in-out [transition-duration:0.3s] size-[1.75rem] min-[768px]:size-[2rem] [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]!"
                 loading="eager"
                 decoding="sync"
@@ -58,7 +61,7 @@ export function Navbar() {
               />
             </picture>
             <span className="text-white font-bold tracking-tight hidden text-[0.875rem] leading-5 [font-weight:700] uppercase [letter-spacing:-0.025em] text-[rgb(255_255_255/var(--tw-text-opacity,1))] min-[640px]:block">
-              FAIZAN
+              Faizan Service
             </span>
           </a>
         </div>
@@ -76,7 +79,7 @@ export function Navbar() {
         <div className="flex items-center gap-2 [display:flex] shrink-0 [align-items:center] [gap:0.5rem] min-[768px]:gap-3">
           <a
             className="text-gray-400 hover:text-white text-[12px] tracking-tight transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] block whitespace-nowrap [font-size:12px] font-semibold [letter-spacing:-0.025em] [transition-duration:0.3s] px-1 min-[640px]:text-[13px] [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-            href="#account"
+            href="#super-admin"
           >
             Sign in
           </a>
@@ -102,9 +105,11 @@ export function Navbar() {
             </svg>
           </a>
           <button
+            type="button"
+            onClick={() => setIsMobileMenuOpen((previous) => !previous)}
             className="text-white rounded-full transition-colors text-[rgb(255_255_255/var(--tw-text-opacity,1))] p-2 rounded-[9999px] min-[1024px]:hidden focus-visible:rounded-md hover:bg-[rgba(255,255,255,0.05)]"
             aria-label="Open menu"
-            aria-expanded="false"
+            aria-expanded={isMobileMenuOpen}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -121,6 +126,34 @@ export function Navbar() {
               <use href={drawing("svg/open-menu.svg#i")} />
             </svg>
           </button>
+        </div>
+        <div
+          className={`${isMobileMenuOpen ? "flex" : "hidden"} min-[1024px]:hidden absolute left-4 right-4 top-[calc(100%+0.75rem)] flex-col rounded-2xl border border-white/10 bg-black/90 p-4 backdrop-blur-xl`}
+        >
+          <a
+            className="px-2 py-2 text-sm text-gray-300 hover:text-white"
+            href="#home"
+            onClick={() => setIsMobileMenuOpen(false)}
+          >
+            Home
+          </a>
+          {topNavLinks.map((item, index) => (
+            <a
+              key={index}
+              className="px-2 py-2 text-sm text-gray-300 hover:text-white"
+              href={item.navHref}
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              {item.navLabel}
+            </a>
+          ))}
+          <a
+            className="mt-2 rounded-full bg-white px-4 py-2 text-center text-sm font-semibold text-black"
+            href="#download"
+            onClick={() => setIsMobileMenuOpen(false)}
+          >
+            Download
+          </a>
         </div>
       </nav>
     </div>

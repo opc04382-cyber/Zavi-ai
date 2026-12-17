@@ -8,6 +8,7 @@ export function FounderStory() {
         style={{ opacity: "0.1" }}
       />
       <section
+        id="guide"
         aria-labelledby="founder-heading"
         className="relative z-10 [position:relative] [z-index:10] pb-20 pt-6 min-[768px]:pb-28 min-[768px]:pt-10"
       >
@@ -24,7 +25,7 @@ export function FounderStory() {
               id="founder-heading"
               className="font-bold text-white text-[1.875rem] [font-weight:700] mb-4 leading-9 tracking-tighter text-[rgb(255_255_255/var(--tw-text-opacity,1))] [text-wrap-style:balance] min-[768px]:text-[3rem] min-[768px]:leading-none"
             >
-              Behind FAIZAN
+              Behind Faizan Service
             </h2>
             <p className="text-[0.875rem] leading-5 font-light text-[rgba(255,255,255,0.5)] min-[768px]:text-base/6">
               Meet the founder, and the vision that brought it to life.
@@ -40,13 +41,15 @@ export function FounderStory() {
             />
             <div
               role="region"
-              aria-label="The journey behind FAIZAN"
+              aria-label="The journey behind Faizan Service"
               className="relative bg-black border border-white/10 shadow-[0_40px_120px_-30px_rgba(0,0,0,0.9)] [position:relative] bg-[rgb(0_0_0/var(--tw-bg-opacity,1))] [box-shadow:var(--tw-ring-offset-shadow,0_0_#0000),var(--tw-ring-shadow,0_0_#0000),var(--tw-shadow)] [border-width:1px] border-[rgba(255,255,255,0.1)] rounded-[20px] overflow-hidden min-[768px]:rounded-[28px] max-[768px]:focus-visible:rounded-md"
             >
               <div className="relative [position:relative] aspect-video">
-                <button
-                  type="button"
-                  aria-label="Play video: The journey behind FAIZAN"
+                <a
+                  href="https://youtube.com/@inventorusman?si=P4s8H2lpRQnghJv4"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Play video: The journey behind Faizan Service"
                   className="group absolute inset-0 w-full cursor-pointer focus-visible:ring-2 focus-visible:ring-[#d4a853] focus-visible:ring-offset-2 focus-visible:ring-offset-black [cursor:pointer] [position:absolute] [inset:0px] size-[100%] focus:[outline:transparent_solid_2px] focus:outline-offset-2 focus-visible:[box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0_0_#0000)]"
                 >
                   <picture className="contents">
@@ -57,7 +60,7 @@ export function FounderStory() {
                     />
                     <img
                       src="https://c.animaapp.com/G0RbcNMVWNijjyBLyloJQQ/assets/stonic-demo-thumb.jpg"
-                      alt="The journey behind FAIZAN"
+                      alt="The journey behind Faizan Service"
                       className="absolute inset-0 w-full group-hover:scale-[1.03] [position:absolute] object-cover [transition-property:transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-[1.2s] [inset:0px] size-[100%] [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]!"
                       decoding="async"
                       width="1280"
@@ -93,10 +96,10 @@ export function FounderStory() {
                       Meet the founder · 1:22
                     </span>
                     <span className="text-white tracking-tight text-[0.875rem] leading-5 font-semibold [letter-spacing:-0.025em] text-[rgb(255_255_255/var(--tw-text-opacity,1))] min-[768px]:text-lg/7">
-                      The journey behind FAIZAN
+                      The journey behind Faizan Service
                     </span>
                   </span>
-                </button>
+                </a>
               </div>
             </div>
           </div>
@@ -112,7 +115,7 @@ export function FounderStory() {
               />
               <img
                 src="https://c.animaapp.com/G0RbcNMVWNijjyBLyloJQQ/assets/iu.png"
-                alt="Inventor Usman — Founder of FAIZAN"
+                alt="Faizan Rajak — Owner of Faizan Service"
                 className="rounded-full ring-1 ring-white/10 shrink-0 bg-[rgba(255,255,255,0.04)] object-cover [box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0_0_#0000)] rounded-[9999px] size-[2.25rem] focus-visible:rounded-md"
                 decoding="async"
                 width="225"
@@ -121,10 +124,10 @@ export function FounderStory() {
             </picture>
             <div className="text-left leading-tight">
               <div className="text-white text-[0.875rem] leading-5 font-semibold text-[rgb(255_255_255/var(--tw-text-opacity,1))]">
-                Inventor Usman
+                Faizan Rajak
               </div>
               <div className="text-[0.75rem] leading-4 text-[rgba(255,255,255,0.4)]">
-                Founder of FAIZAN
+                Owner of Faizan Service
               </div>
             </div>
             <span
@@ -133,7 +136,7 @@ export function FounderStory() {
             />
             <a
               className="group items-center hover:text-white transition-colors text-[rgba(255,255,255,0.6)] inline-flex [align-items:center] text-[0.75rem] leading-4 gap-1.5 hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))] min-[768px]:text-sm/5"
-              href="https://stonicai.com/about"
+              href="#about"
             >
               Our story
               <svg

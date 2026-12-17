@@ -136,7 +136,7 @@ const dailyWorldHighlights: FeatureListItemProps[] = [
   {
     itemClassName:
       "flex [display:flex] items-start mt-[calc(1rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(1rem*var(--tw-space-y-reverse))] gap-3.5",
-    labelText: "Tap one, and talk about it with FAIZAN.",
+    labelText: "Tap one, and talk about it with Faizan Service.",
   },
 ];
 
@@ -153,7 +153,10 @@ export function StonicCharacter() {
         className="absolute inset-0 bg-black pointer-events-none [position:absolute] z-0 bg-[rgb(0_0_0/var(--tw-bg-opacity,1))] [inset:0px]"
         style={{ opacity: "0.2" }}
       />
-      <section className="relative [position:relative] overflow-x-clip bg-transparent">
+      <section
+        id="about"
+        className="relative [position:relative] overflow-x-clip bg-transparent"
+      >
         <div className="absolute inset-0 pointer-events-none [position:absolute] bg-[radial-gradient(circle,rgba(10,10,21,0.4),rgba(0,0,0,0.2))] [inset:0px]" />
         <div className="relative z-10 px-4 flex flex-col items-center [position:relative] [z-index:10] [display:flex] [flex-direction:column] [align-items:center] pt-24 [padding-inline:1rem] min-[768px]:pt-40">
           <div className="absolute inset-0 opacity-40 pointer-events-none [position:absolute] opacity-[0.4] [inset:0px] overflow-hidden">
@@ -243,13 +246,13 @@ export function StonicCharacter() {
               className="text-cyan-400 mb-6 block text-[10px] font-medium uppercase text-[rgb(34_211_238/var(--tw-text-opacity,1))] min-[768px]:text-xs/4"
               style={{ opacity: "1", letterSpacing: "0.5em" }}
             >
-              Inside FAIZAN
+              Inside Faizan Service
             </span>
             <h2
               className="text-white tracking-tight text-[2.25rem] font-medium mb-6 leading-10 [letter-spacing:-0.025em] text-[rgb(255_255_255/var(--tw-text-opacity,1))] min-[768px]:text-[4.5rem] min-[768px]:leading-none"
               style={{ opacity: "1", transform: "none" }}
             >
-              Meet FAIZAN.
+              Meet Faizan Service.
             </h2>
             <p
               className="text-gray-400 max-w-2xl text-[1.125rem] leading-7 font-light tracking-wide text-[rgb(156_163_175/var(--tw-text-opacity,1))] mx-auto min-[768px]:text-[1.25rem]"
@@ -275,7 +278,7 @@ export function StonicCharacter() {
                 />
                 <img
                   src="https://c.animaapp.com/G0RbcNMVWNijjyBLyloJQQ/assets/stonic-interface-2026-11.png"
-                  alt="FAIZAN 3.1.22 interface: the female character made of light in the center, wired to Memory, Skills, Character and Setting, the Your world panel with three daily picks on the left, the Visual Hub below and the voice chat on the right"
+                  alt="Faizan Service 3.1.22 interface: the female character made of light in the center, wired to Memory, Skills, Character and Setting, the Your world panel with three daily picks on the left, the Visual Hub below and the voice chat on the right"
                   width="1919"
                   height="1030"
                   decoding="async"
@@ -286,8 +289,8 @@ export function StonicCharacter() {
             </div>
           </div>
           <p className="px-4 text-gray-500 mt-6 max-w-md text-center text-[11px] font-medium tracking-wide text-[rgb(107_114_128/var(--tw-text-opacity,1))] mx-auto [padding-inline:1rem] min-[768px]:text-[12px]">
-            A real screenshot from FAIZAN 3.1.22. Choose your character and her
-            look inside the app.
+            A real screenshot from Faizan Service 3.1.22. Choose your character
+            and her look inside the app.
           </p>
         </div>
         <div className="relative z-10 px-4 flex [position:relative] [z-index:10] mt-10 [display:flex] justify-center [padding-inline:1rem] min-[768px]:mt-14">
@@ -316,9 +319,9 @@ export function StonicCharacter() {
                 className="text-gray-400 mb-8 text-[1rem] leading-relaxed font-light text-[rgb(156_163_175/var(--tw-text-opacity,1))] min-[768px]:text-lg/7"
                 style={{ opacity: "1", transform: "none" }}
               >
-                This is FAIZAN's living core: the character you talk to. Hit
-                Start AI, say something, and watch it think. Four circuits shape
-                who it is:
+                This is Faizan Service's living core: the character you talk to.
+                Hit Start AI, say something, and watch it think. Four circuits
+                shape who it is:
               </p>
               <ul className="space-y-4">
                 <li
@@ -357,7 +360,7 @@ export function StonicCharacter() {
                     />
                     <img
                       src="https://c.animaapp.com/G0RbcNMVWNijjyBLyloJQQ/assets/stonic-core-2026-11.png"
-                      alt="FAIZAN core: the female character made of light, speaking, with Memory, Skills, Character and Setting wired into her card"
+                      alt="Faizan Service core: the female character made of light, speaking, with Memory, Skills, Character and Setting wired into her card"
                       className="w-full h-auto [width:100%]"
                       decoding="async"
                       width="887"
@@ -389,9 +392,9 @@ export function StonicCharacter() {
                 className="text-gray-400 mb-8 text-[1rem] leading-relaxed font-light text-[rgb(156_163_175/var(--tw-text-opacity,1))] min-[768px]:text-lg/7"
                 style={{ opacity: "1", transform: "none" }}
               >
-                Once a day, FAIZAN reads what it remembers about you, searches
-                the web for the things you care about, and leaves you three
-                short picks with a summary.
+                Once a day, Faizan Service reads what it remembers about you,
+                searches the web for the things you care about, and leaves you
+                three short picks with a summary.
               </p>
               <ul className="space-y-4">
                 {dailyWorldHighlights.map((item, index) => (
@@ -399,8 +402,8 @@ export function StonicCharacter() {
                 ))}
               </ul>
               <p className="text-[12px] mt-7 [font-size:12px] leading-relaxed text-[rgba(255,255,255,0.35)]">
-                Runs on your AI engine: FAIZAN Cloud, or your own API key with
-                web search.
+                Runs on your AI engine: Faizan Service Cloud, or your own API
+                key with web search.
               </p>
             </div>
             <div
@@ -507,12 +510,12 @@ export function StonicCharacter() {
               It's the closest thing to having a sci-fi AI of your own inside
               your PC.
             </p>
-            <button
+            <a
               className="group rounded-full bg-white text-black flex items-center transition-all duration-300 hover:bg-gray-100 shadow-[0_10px_40px_-10px_rgba(255,255,255,0.35)] font-semibold text-[rgb(0_0_0/var(--tw-text-opacity,1))] bg-[rgb(255_255_255/var(--tw-bg-opacity,1))] [display:flex] [align-items:center] [box-shadow:var(--tw-ring-offset-shadow,0_0_#0000),var(--tw-ring-shadow,0_0_#0000),var(--tw-shadow)] [transition-property:all] ease-in-out [transition-duration:0.3s] mx-auto py-5 px-10 rounded-[9999px] gap-2.5 focus-visible:rounded-md [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:bg-[rgb(243_244_246/var(--tw-bg-opacity,1))]"
-              tabIndex={0}
+              href="#download"
               style={{ opacity: "1", transform: "none" }}
             >
-              Experience FAIZAN
+              Experience Faizan Service
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -527,7 +530,7 @@ export function StonicCharacter() {
               >
                 <use href={drawing("svg/graphic.svg#i")} />
               </svg>
-            </button>
+            </a>
           </div>
         </div>
       </section>

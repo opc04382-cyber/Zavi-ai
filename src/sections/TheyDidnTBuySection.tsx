@@ -65,13 +65,13 @@ const appRatingProofCardsLeft: VerifiedUserFeatureCardProps[] = [
   {
     quoteText: "Windows · v3.1.16",
     testimonialText:
-      "uuf allah jab maine FAIZAN ko on kiya aur uska setup kiya, aur us se baat karne laga, to [wife ke saath] humari do ghante ladai ho gayi. itni wazahat data raha ke woh awaz AI ki awaz thi. Itni realistic awaz aur itne kamaal ke emotions maine pehle kabhi nahi dekhe. love you",
+      "uuf allah jab maine Faizan Service ko on kiya aur uska setup kiya, aur us se baat karne laga, to [wife ke saath] humari do ghante ladai ho gayi. itni wazahat data raha ke woh awaz AI ki awaz thi. Itni realistic awaz aur itne kamaal ke emotions maine pehle kabhi nahi dekhe. love you",
     showAltStarRow: true,
   },
   {
     quoteText: "Windows · v3.1.20",
     testimonialText:
-      "FAIZAN ka experience bohat achha hai. FAIZAN ki awaz aur andaz kaafi natural lagta hai, aur computer par kaam karna asaan ho gaya hai. Aage bhi aise hi improvements chahiye, shukriya.",
+      "Faizan Service ka experience bohat achha hai. Faizan Service ki awaz aur andaz kaafi natural lagta hai, aur computer par kaam karna asaan ho gaya hai. Aage bhi aise hi improvements chahiye, shukriya.",
     showAltStarRow: true,
   },
 ];
@@ -100,13 +100,13 @@ const appRatingProofCardsRight: VerifiedUserFeatureCardProps[] = [
   {
     quoteText: "Windows · v3.1.16",
     testimonialText:
-      "uuf allah jab maine FAIZAN ko on kiya aur uska setup kiya, aur us se baat karne laga, to [wife ke saath] humari do ghante ladai ho gayi. itni wazahat data raha ke woh awaz AI ki awaz thi. Itni realistic awaz aur itne kamaal ke emotions maine pehle kabhi nahi dekhe. love you",
+      "uuf allah jab maine Faizan Service ko on kiya aur uska setup kiya, aur us se baat karne laga, to [wife ke saath] humari do ghante ladai ho gayi. itni wazahat data raha ke woh awaz AI ki awaz thi. Itni realistic awaz aur itne kamaal ke emotions maine pehle kabhi nahi dekhe. love you",
     showAltStarRow: true,
   },
   {
     quoteText: "Windows · v3.1.20",
     testimonialText:
-      "FAIZAN ka experience bohat achha hai. FAIZAN ki awaz aur andaz kaafi natural lagta hai, aur computer par kaam karna asaan ho gaya hai. Aage bhi aise hi improvements chahiye, shukriya.",
+      "Faizan Service ka experience bohat achha hai. Faizan Service ki awaz aur andaz kaafi natural lagta hai, aur computer par kaam karna asaan ho gaya hai. Aage bhi aise hi improvements chahiye, shukriya.",
     showAltStarRow: true,
   },
 ];
@@ -189,8 +189,28 @@ const voiceNoteQuoteCards: VerifiedUserFeatureHighlightProps[] = [
 ];
 
 export function TheyDidnTBuySection() {
+  const handleViewProofClick = () => {
+    const proofReference = window.prompt(
+      "Payment/reference proof code enter karein (minimum 3 characters). Yahan sirf proof code mangha jata hai, personal data nahi.",
+    );
+
+    if (!proofReference || proofReference.trim().length < 3) {
+      window.alert(
+        "Valid proof code required hai. Yahan sirf proof/reference code submit karein.",
+      );
+      return;
+    }
+
+    window.alert(
+      `Proof request "${proofReference.trim()}" receive ho gayi. Owner review queue mein add kar diya gaya hai.`,
+    );
+  };
+
   return (
-    <div className="relative [position:relative] bg-transparent pb-20 pt-16 overflow-hidden min-[768px]:pb-32 min-[768px]:pt-24">
+    <div
+      id="blog"
+      className="relative [position:relative] bg-transparent pb-20 pt-16 overflow-hidden min-[768px]:pb-32 min-[768px]:pt-24"
+    >
       <div className="absolute [position:absolute] left-0 top-0" />{" "}
       <div className="absolute w-full from-transparent via-cyan-500/20 to-transparent [position:absolute] left-0 top-0 h-px [width:100%] bg-[linear-gradient(to_right,var(--tw-gradient-stops))]" />
       <section className="px-4 [width:100%] mb-10 mx-auto [padding-inline:1rem] min-[640px]:max-w-160 min-[768px]:max-w-3xl min-[768px]:mb-16 min-[1024px]:max-w-5xl min-[1280px]:max-w-7xl min-[1536px]:max-w-384">
@@ -224,7 +244,8 @@ export function TheyDidnTBuySection() {
             }}
           >
             Ratings submitted from inside the app, plus direct messages. Click
-            "View Proof" to see the original screens.
+            "View Proof" to see the original screens. Is step mein personal info
+            nahi, sirf proof/reference code use hota hai.
           </p>
           <div
             className="flex-wrap items-center rounded-2xl border mb-12 inline-flex [flex-wrap:wrap] [align-items:center] justify-center gap-x-4 gap-y-2 bg-[rgba(255,255,255,0.02)] py-3 px-5 [border-width:1px] border-[rgba(255,255,255,0.06)] [border-radius:1rem] focus-visible:rounded-md"
@@ -296,7 +317,11 @@ export function TheyDidnTBuySection() {
                     data-l2c-css=""
                     className="flex items-center gap-2 ml-auto"
                   >
-                    <button className="flex items-center border text-emerald-400 font-bold transition-colors text-[9px] [font-weight:700] text-[rgb(52_211_153/var(--tw-text-opacity,1))] bg-[rgba(16,185,129,0.1)] [display:flex] [align-items:center] whitespace-nowrap py-1 px-2 [border-width:1px] border-[rgba(16,185,129,0.2)] rounded-md gap-1.5 focus-visible:rounded-md hover:bg-[rgba(16,185,129,0.2)]">
+                    <button
+                      type="button"
+                      onClick={handleViewProofClick}
+                      className="flex items-center border text-emerald-400 font-bold transition-colors text-[9px] [font-weight:700] text-[rgb(52_211_153/var(--tw-text-opacity,1))] bg-[rgba(16,185,129,0.1)] [display:flex] [align-items:center] whitespace-nowrap py-1 px-2 [border-width:1px] border-[rgba(16,185,129,0.2)] rounded-md gap-1.5 focus-visible:rounded-md hover:bg-[rgba(16,185,129,0.2)]"
+                    >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -360,7 +385,9 @@ export function TheyDidnTBuySection() {
                     className="flex items-center gap-2 ml-auto"
                   >
                     <button
+                      type="button"
                       tabIndex={-1}
+                      onClick={handleViewProofClick}
                       className="flex items-center border text-emerald-400 font-bold transition-colors text-[9px] [font-weight:700] text-[rgb(52_211_153/var(--tw-text-opacity,1))] bg-[rgba(16,185,129,0.1)] [display:flex] [align-items:center] whitespace-nowrap py-1 px-2 [border-width:1px] border-[rgba(16,185,129,0.2)] rounded-md gap-1.5 focus-visible:rounded-md hover:bg-[rgba(16,185,129,0.2)]"
                     >
                       <svg

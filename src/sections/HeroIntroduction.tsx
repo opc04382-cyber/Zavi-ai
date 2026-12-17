@@ -4,6 +4,7 @@ export function HeroIntroduction() {
   return (
     <section className="relative [position:relative]">
       <section
+        id="home"
         aria-label="Hero Introduction"
         className="relative flex flex-col items-center [--stage-h:clamp(230px,min(40svh,calc(100svh_-_420px)),420px)] sm:[--stage-h:clamp(250px,min(50svh,calc(100svh_-_360px)),660px)] lg:[--stage-h:clamp(340px,min(68svh,44vw),700px)] [position:relative] [display:flex] min-h-svh [flex-direction:column] [align-items:center] justify-center pb-10 pt-18 overflow-hidden min-[768px]:pt-21"
       >
@@ -79,7 +80,7 @@ export function HeroIntroduction() {
             >
               <a
                 className="btn-pill group w-full text-[rgb(5,5,8)] [width:100%] bg-[image:initial] [background-position-x:initial] [background-position-y:initial] [background-size:initial] [background-repeat:initial] [background-attachment:initial] [background-origin:initial] [background-clip:initial] bg-[rgb(245,245,247)] [box-shadow:rgba(255,255,255,0.3)_0px_10px_40px_-10px] min-h-15! text-[17px]! min-[640px]:w-2xs hover:bg-[image:initial] hover:[background-position-x:initial] hover:[background-position-y:initial] hover:[background-size:initial] hover:[background-repeat:initial] hover:[background-attachment:initial] hover:[background-origin:initial] hover:[background-clip:initial] hover:bg-[rgb(255,255,255)] hover:[transform:translateY(-1px)] hover:[box-shadow:rgba(255,255,255,0.4)_0px_14px_50px_-10px] active:[transform:translateY(0px)_scale(0.98)]"
-                href="https://stonicai.com/download"
+                href="#download"
               >
                 Download for Windows
                 <svg

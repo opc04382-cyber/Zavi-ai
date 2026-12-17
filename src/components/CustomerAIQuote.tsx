@@ -52,7 +52,7 @@ export function CustomerAIQuote() {
       <p className="mb-6 text-[14px] font-light italic leading-relaxed text-[rgba(255,255,255,0.8)]">
         {'"'}
         {
-          "FAIZAN feels more like a true assistant than a command-based tool. Its ability to understand intent and execute complex tasks naturally is impressive."
+          "Faizan Service feels more like a true assistant than a command-based tool. Its ability to understand intent and execute complex tasks naturally is impressive."
         }
         {'"'}
       </p>

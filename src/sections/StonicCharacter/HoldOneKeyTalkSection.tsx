@@ -58,7 +58,7 @@ const pushToTalkFeatureBullets: FeatureListItemProps[] = [
     itemClassName:
       "flex [display:flex] items-start mt-[calc(1rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(1rem*var(--tw-space-y-reverse))] gap-3.5",
     labelText:
-      "A small bar at the top of your screen keeps FAIZAN close, and steps aside during your calls.",
+      "A small bar at the top of your screen keeps Faizan Service close, and steps aside during your calls.",
   },
   {
     itemClassName:
@@ -183,8 +183,8 @@ export function HoldOneKeyTalkSection() {
             className="text-gray-400 mb-8 text-[1rem] leading-relaxed font-light text-[rgb(156_163_175/var(--tw-text-opacity,1))] min-[768px]:text-lg/7"
             style={{ opacity: "1", transform: "none" }}
           >
-            Hold the key below Esc, say what's on your mind, and let go. FAIZAN
-            answers right away, while you stay in whatever you're doing.
+            Hold the key below Esc, say what's on your mind, and let go. Faizan
+            Service answers right away, while you stay in whatever you're doing.
           </p>
           <ul className="space-y-4">
             {pushToTalkFeatureBullets.map((item, index) => (

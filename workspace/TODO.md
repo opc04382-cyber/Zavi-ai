@@ -23,23 +23,23 @@ This file powers chat suggestion chips. Keep it focused and actionable.
 - Don't be afraid to suggest features the user hasn't explicitly mentioned.
 </instructions>
 
-<todo id="wire-firebase-live">
-Wire the new admin config to a real Firebase project
-Implement secure runtime bootstrapping from owner-provided Firebase settings with validation and fail-safe fallback.
+<todo id="admin-control-regression-qa">
+Run owner admin control regression QA
+Validate protected login, owner session behavior, and account/WhatsApp/payment field update-save-export cycle.
 </todo>
-<todo id="build-auth-backend">
-Implement production auth and session backend
-Add secure signup/login/logout/reset APIs, hashed passwords, server-side sessions, and protected account routes.
+<todo id="database-persistence-regression-qa">
+Run Step 4 database persistence regression QA
+Validate save/sync/reset flows, persistence key changes, and hydration from DB record on reload.
 </todo>
-<todo id="add-admin-rbac">
-Enforce server-side RBAC for super admin
-Back the current role matrix with real permission checks, admin audit logs, and owner-only route protection.
+<todo id="purchase-proof-regression-qa">
+Run purchase-proof transaction regression QA
+Validate download trigger, proof submit validations, personal-info guidance copy, DB write, and admin approve/reject/pending review cycle.
 </todo>
-<todo id="connect-database-cms">
-Persist admin-managed settings in database
-Store branding, pricing, integrations, page content, and publish states via secure CRUD APIs.
+<todo id="cta-regression-qa">
+Run CTA regression QA after Step 2 wiring
+Verify all links/buttons map correctly on desktop/mobile and no dead interactive point remains.
 </todo>
-<todo id="add-e2e-audit-suite">
-Add automated full-site and admin security test suite
-Use Playwright to test flows, console/network failures, responsive behavior, and auth/authorization boundaries.
+<todo id="final-integration-qa">
+Run full integration QA after setup completion
+Validate all routes, forms, admin updates, and transaction flow end-to-end before final publish.
 </todo>

@@ -1,0 +1,21 @@
+<svg width="644" height="644" viewBox="0 0 644 644" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="644" height="644" rx="128" fill="#020303"/>
+  <circle cx="322" cy="322" r="258" stroke="url(#ring)" stroke-width="22"/>
+  <path d="M178 179H465V259H259V306H406V385H259V465H178V179Z" fill="url(#greenFill)"/>
+  <path d="M466 465H178V385H385V338H238V259H466V465Z" fill="url(#whiteFill)"/>
+  <defs>
+    <linearGradient id="ring" x1="84" y1="88" x2="560" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78FF43"/>
+      <stop offset="0.55" stop-color="#32D74B"/>
+      <stop offset="1" stop-color="#18E0FF"/>
+    </linearGradient>
+    <linearGradient id="greenFill" x1="178" y1="179" x2="466" y2="465" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#84FF4A"/>
+      <stop offset="1" stop-color="#18C85A"/>
+    </linearGradient>
+    <linearGradient id="whiteFill" x1="466" y1="259" x2="178" y2="465" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C6CCD6"/>
+    </linearGradient>
+  </defs>
+</svg>

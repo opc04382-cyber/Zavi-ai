@@ -27,13 +27,13 @@ const howToSteps: HowToStepListItemProps[] = [
   {
     stepLiClassName: "flex [display:flex] items-start gap-3",
     stepNumber: "1",
-    stepInstruction: "Download FAIZAN on your PC and sign in",
+    stepInstruction: "Download Faizan Service on your PC and sign in",
   },
   {
     stepLiClassName:
       "flex [display:flex] items-start mt-[calc(.625rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(.625rem*var(--tw-space-y-reverse))] gap-3",
     stepNumber: "2",
-    stepInstruction: "Open Settings → FAIZAN Remote",
+    stepInstruction: "Open Settings → Faizan Service Remote",
   },
   {
     stepLiClassName:
@@ -53,21 +53,21 @@ export function StonicInYourPocketSection() {
               className="text-cyan-400 mb-6 block text-[10px] font-medium uppercase text-[rgb(34_211_238/var(--tw-text-opacity,1))] min-[768px]:text-xs/4"
               style={{ opacity: "1", letterSpacing: "0.45em" }}
             >
-              FAIZAN Remote
+              Faizan Service Remote
             </span>
             <h2
               className="text-white tracking-tight text-[1.875rem] font-medium mb-6 leading-9 [letter-spacing:-0.025em] text-[rgb(255_255_255/var(--tw-text-opacity,1))] min-[768px]:text-[3rem] min-[768px]:leading-none"
               style={{ opacity: "1", transform: "none" }}
             >
-              FAIZAN, in your pocket.
+              Faizan Service, in your pocket.
             </h2>
             <p
               className="text-gray-400 text-[1rem] leading-relaxed font-light text-[rgb(156_163_175/var(--tw-text-opacity,1))] min-[768px]:text-lg/7"
               style={{ opacity: "1", transform: "none" }}
             >
               Step out, pop in your earbuds, and keep the conversation going.
-              Call FAIZAN from your phone — the same character, the same voice,
-              while your PC is on.
+              Call Faizan Service from your phone — the same character, the same
+              voice, while your PC is on.
             </p>
           </div>
           <div
@@ -78,7 +78,7 @@ export function StonicInYourPocketSection() {
               <div className="pb-6 pt-7 px-5 min-[640px]:px-8">
                 <div
                   role="group"
-                  aria-label="FAIZAN runs on your PC at home; you call it from your phone and talk through your earbud, anywhere."
+                  aria-label="Faizan Service runs on your PC at home; you call it from your phone and talk through your earbud, anywhere."
                   className="grid items-center [display:grid] grid-cols-[auto_1.7fr_auto_0.8fr_auto] [align-items:center] gap-y-3"
                 >
                   <span
@@ -200,8 +200,8 @@ export function StonicInYourPocketSection() {
               </div>
             </div>
             <p className="text-gray-500 text-[12px] mt-4 text-center [font-size:12px] leading-relaxed text-[rgb(107_114_128/var(--tw-text-opacity,1))] min-[1024px]:text-left">
-              Works while your PC is on and FAIZAN is open, signed in to the
-              same account. Keep the call screen open on your phone.
+              Works while your PC is on and Faizan Service is open, signed in to
+              the same account. Keep the call screen open on your phone.
             </p>
           </div>
         </div>
@@ -241,7 +241,7 @@ export function StonicInYourPocketSection() {
                   />
                   <img
                     src="https://c.animaapp.com/G0RbcNMVWNijjyBLyloJQQ/assets/stonic-remote-call-female.png"
-                    alt="A call on FAIZAN Remote — a glowing female character listening, with Mute, Pocket and End buttons"
+                    alt="A call on Faizan Service Remote — a glowing female character listening, with Mute, Pocket and End buttons"
                     className="w-full object-cover object-[center_top] size-[100%]"
                     decoding="async"
                     width="1082"

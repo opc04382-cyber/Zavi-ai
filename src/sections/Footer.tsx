@@ -19,52 +19,41 @@ function FooterLinkItem({ linkHref, linkLabel }: FooterLinkItemProps) {
 }
 
 const productNavLinks: FooterLinkItemProps[] = [
-  {
-    linkHref: "https://stonicai.com/ai-character-for-pc",
-    linkLabel: "AI Character for PC",
-  },
-  { linkHref: "https://stonicai.com/pricing", linkLabel: "Pricing" },
-  { linkHref: "#pricing", linkLabel: "FAIZAN Cloud" },
-  { linkHref: "https://stonicai.com/download", linkLabel: "Download" },
-  { linkHref: "https://stonicai.com/releases", linkLabel: "Releases" },
-  { linkHref: "https://stonicai.com/changelog", linkLabel: "Changelog" },
+  { linkHref: "#about", linkLabel: "AI Character for PC" },
+  { linkHref: "#pricing", linkLabel: "Pricing" },
+  { linkHref: "#pricing", linkLabel: "Faizan Service Cloud" },
+  { linkHref: "#download", linkLabel: "Download" },
+  { linkHref: "#guide", linkLabel: "Releases" },
+  { linkHref: "#blog", linkLabel: "Changelog" },
 ];
 
 const resourceNavLinks: FooterLinkItemProps[] = [
-  { linkHref: "https://stonicai.com/compare", linkLabel: "Compare" },
-  {
-    linkHref: "https://stonicai.com/compare/copilot-alternative",
-    linkLabel: "Copilot Alternative",
-  },
-  {
-    linkHref: "https://stonicai.com/compare/stonic-ai-vs-cortana",
-    linkLabel: "Cortana Replacement",
-  },
-  {
-    linkHref: "https://stonicai.com/ai-assistant-urdu-hindi",
-    linkLabel: "Urdu / Hindi",
-  },
-  {
-    linkHref: "https://stonicai.com/blog/stonic-ai-for-android-and-iphone",
-    linkLabel: "Android and iPhone",
-  },
-  { linkHref: "#pricing", linkLabel: "Is FAIZAN Free?" },
+  { linkHref: "#about", linkLabel: "Compare" },
+  { linkHref: "#about", linkLabel: "Copilot Alternative" },
+  { linkHref: "#about", linkLabel: "Cortana Replacement" },
+  { linkHref: "#about", linkLabel: "Urdu / Hindi" },
+  { linkHref: "#download", linkLabel: "Android and iPhone" },
+  { linkHref: "#pricing", linkLabel: "Is Faizan Service Free?" },
 ];
 
 const legalNavLinks: FooterLinkItemProps[] = [
-  { linkHref: "https://stonicai.com/privacy", linkLabel: "Privacy" },
-  { linkHref: "https://stonicai.com/refund", linkLabel: "Refund" },
-  { linkHref: "https://stonicai.com/delivery", linkLabel: "Delivery" },
+  { linkHref: "#contact", linkLabel: "Privacy" },
+  { linkHref: "#contact", linkLabel: "Refund" },
+  { linkHref: "#contact", linkLabel: "Delivery" },
 ];
 
 export function Footer() {
   return (
     <div className="relative bg-black [position:relative] bg-[rgb(0_0_0/var(--tw-bg-opacity,1))]">
       <footer
-        aria-label="FAIZAN Footer"
+        id="contact"
+        aria-label="Faizan Service Footer"
         className="relative z-10 [position:relative] [z-index:10] bg-transparent"
       >
-        <div className="[border-top-width:1px] border-[rgba(255,255,255,0.07)]">
+        <div
+          id="download"
+          className="[border-top-width:1px] border-[rgba(255,255,255,0.07)]"
+        >
           <div className="[width:100%] max-w-6xl mx-auto py-16 px-6 min-[768px]:py-20">
             <div className="flex flex-col [display:flex] [flex-direction:column] gap-8 min-[1024px]:flex-row min-[1024px]:items-center min-[1024px]:justify-between">
               <div>
@@ -79,7 +68,7 @@ export function Footer() {
               <div className="flex flex-col gap-4 [display:flex] shrink-0 [flex-direction:column] [gap:1rem] min-[640px]:flex-row">
                 <a
                   className="btn-pill text-[rgb(5,5,8)] bg-[image:initial] [background-position-x:initial] [background-position-y:initial] [background-size:initial] [background-repeat:initial] [background-attachment:initial] [background-origin:initial] [background-clip:initial] bg-[rgb(245,245,247)] [box-shadow:rgba(255,255,255,0.3)_0px_10px_40px_-10px] hover:bg-[image:initial] hover:[background-position-x:initial] hover:[background-position-y:initial] hover:[background-size:initial] hover:[background-repeat:initial] hover:[background-attachment:initial] hover:[background-origin:initial] hover:[background-clip:initial] hover:bg-[rgb(255,255,255)] hover:[transform:translateY(-1px)] hover:[box-shadow:rgba(255,255,255,0.4)_0px_14px_50px_-10px] active:[transform:translateY(0px)_scale(0.98)]"
-                  href="https://stonicai.com/download"
+                  href="#download"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -99,7 +88,7 @@ export function Footer() {
                 </a>
                 <a
                   className="btn-pill [border:1px_solid_var(--border-medium)] text-[rgb(245,245,247)] bg-[image:initial] [background-position-x:initial] [background-position-y:initial] [background-size:initial] [background-repeat:initial] [background-attachment:initial] [background-origin:initial] [background-clip:initial] bg-[rgba(255,255,255,0.04)] [backdrop-filter:blur(12px)] hover:bg-[image:initial] hover:[background-position-x:initial] hover:[background-position-y:initial] hover:[background-size:initial] hover:[background-repeat:initial] hover:[background-attachment:initial] hover:[background-origin:initial] hover:[background-clip:initial] hover:bg-[rgba(255,255,255,0.08)] hover:[transform:translateY(-1px)] hover:border-(--border-strong) active:[transform:translateY(0px)_scale(0.98)]"
-                  href="https://stonicai.com/pricing"
+                  href="#pricing"
                 >
                   {"Start Free "}
                   <svg
@@ -127,7 +116,7 @@ export function Footer() {
               <div className="min-[768px]:col-span-4 min-[768px]:pr-10">
                 <a
                   className="flex items-center group [display:flex] w-fit [align-items:center] gap-2.5"
-                  href="https://stonicai.com/"
+                  href="#home"
                 >
                   <picture className="contents">
                     <source
@@ -136,8 +125,8 @@ export function Footer() {
                       sizes="32px"
                     />
                     <img
-                      src="https://c.animaapp.com/G0RbcNMVWNijjyBLyloJQQ/assets/logo.png"
-                      alt="FAIZAN logo"
+                      src="/src/assets/faizan-service-logo.svg"
+                      alt="Faizan Service logo"
                       className="group-hover:scale-110 object-contain [transition-property:transform] ease-in-out duration-150 size-[2rem] [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]!"
                       decoding="async"
                       width="644"
@@ -145,13 +134,13 @@ export function Footer() {
                     />
                   </picture>
                   <span className="text-white font-bold tracking-tight text-[0.875rem] leading-5 [font-weight:700] uppercase [letter-spacing:-0.025em] text-[rgb(255_255_255/var(--tw-text-opacity,1))]">
-                    FAIZAN
+                    Faizan Service
                   </span>
                 </a>
                 <p className="text-gray-400 mt-5 max-w-sm text-[14px] leading-relaxed text-[rgb(156_163_175/var(--tw-text-opacity,1))]">
-                  An AI character that lives inside your Windows PC. It listens,
-                  talks back, remembers you, and turns your desktop into a
-                  futuristic interactive experience.
+                  Faizan Service is an AI character that lives inside your
+                  Windows PC. It listens, talks back, remembers you, and turns
+                  your desktop into a futuristic interactive experience.
                 </p>
                 <div className="space-y-3 mt-7">
                   <div className="flex [display:flex] items-start gap-2.5">
@@ -189,10 +178,10 @@ export function Footer() {
                       <use href={drawing("svg/graphic-8.svg#i")} />
                     </svg>
                     <a
-                      href="mailto:support@faizan.ai"
+                      href="mailto:support@faizanservice.com"
                       className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] text-[13px] [transition-duration:0.3s] [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
                     >
-                      support@faizan.ai
+                      support@faizanservice.com
                     </a>
                   </div>
                 </div>
@@ -282,7 +271,7 @@ export function Footer() {
                     <li>
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/"
+                        href="#home"
                       >
                         Overview
                       </a>
@@ -291,9 +280,12 @@ export function Footer() {
                       <FooterLinkItem key={index} {...item} />
                     ))}
                     <li className="mt-[calc(.375rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(.375rem*var(--tw-space-y-reverse))]">
-                      <button className="text-gray-400 hover:text-white transition-colors duration-300 text-[14px] text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-left [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]">
+                      <a
+                        className="text-gray-400 hover:text-white transition-colors duration-300 text-[14px] text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-left [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
+                        href="#blog"
+                      >
                         Reviews
-                      </button>
+                      </a>
                     </li>
                   </ul>
                 </div>
@@ -305,7 +297,7 @@ export function Footer() {
                     <li>
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/features/voice-control"
+                        href="#about"
                       >
                         Voice Control
                       </a>
@@ -313,7 +305,7 @@ export function Footer() {
                     <li className="mt-[calc(.375rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(.375rem*var(--tw-space-y-reverse))]">
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/features/desktop-automation"
+                        href="#about"
                       >
                         Everyday Help
                       </a>
@@ -321,7 +313,7 @@ export function Footer() {
                     <li className="mt-[calc(.375rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(.375rem*var(--tw-space-y-reverse))]">
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/features/offline-private"
+                        href="#about"
                       >
                         {"Privacy & Control"}
                       </a>
@@ -336,7 +328,7 @@ export function Footer() {
                     <li>
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/use-cases"
+                        href="#about"
                       >
                         Use Cases
                       </a>
@@ -354,7 +346,7 @@ export function Footer() {
                     <li>
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/about"
+                        href="#about"
                       >
                         About
                       </a>
@@ -362,7 +354,7 @@ export function Footer() {
                     <li className="mt-[calc(.375rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(.375rem*var(--tw-space-y-reverse))]">
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/blog"
+                        href="#blog"
                       >
                         Blog
                       </a>
@@ -370,20 +362,23 @@ export function Footer() {
                     <li className="mt-[calc(.375rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(.375rem*var(--tw-space-y-reverse))]">
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/guide"
+                        href="#guide"
                       >
                         Guide
                       </a>
                     </li>
                     <li className="mt-[calc(.375rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(.375rem*var(--tw-space-y-reverse))]">
-                      <button className="text-gray-400 hover:text-white transition-colors duration-300 text-[14px] text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-left [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]">
+                      <a
+                        className="text-gray-400 hover:text-white transition-colors duration-300 text-[14px] text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-left [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
+                        href="#faq"
+                      >
                         FAQ
-                      </button>
+                      </a>
                     </li>
                     <li className="mt-[calc(.375rem*calc(1-var(--tw-space-y-reverse)))] mb-[calc(.375rem*var(--tw-space-y-reverse))]">
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/contact"
+                        href="#contact"
                       >
                         Contact
                       </a>
@@ -398,7 +393,7 @@ export function Footer() {
                     <li>
                       <a
                         className="text-gray-400 hover:text-white transition-colors duration-300 text-[rgb(156_163_175/var(--tw-text-opacity,1))] inline-block text-[14px] [transition-duration:0.3s] py-1 [@media(prefers-reduced-motion:reduce)]:duration-[0.01ms]! hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-                        href="https://stonicai.com/terms"
+                        href="#contact"
                       >
                         Terms
                       </a>
@@ -417,7 +412,7 @@ export function Footer() {
             <p className="text-gray-500 text-[13px] text-[rgb(107_114_128/var(--tw-text-opacity,1))]">
               {"© "}
               {"2026"}
-              {" FAIZAN. All rights reserved."}
+              {" Faizan Service. All rights reserved."}
             </p>
             <div className="flex items-center [display:flex] [align-items:center] text-[13px] gap-2.5">
               <span className="text-gray-500 text-[rgb(107_114_128/var(--tw-text-opacity,1))]">

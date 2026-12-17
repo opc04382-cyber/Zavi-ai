@@ -35,8 +35,16 @@ export type AuthIntegrationConfig = {
 
 export type DatabaseIntegrationConfig = {
   mode: IntegrationMode;
-  provider: "firestore" | "postgres" | "mysql" | "mongodb" | "custom" | "none";
+  provider:
+    | "firestore"
+    | "postgres"
+    | "mysql"
+    | "mongodb"
+    | "browser-local"
+    | "custom"
+    | "none";
   connectionLabel: string;
+  persistenceKey: string;
   notes: string;
 };
 
@@ -70,8 +78,21 @@ export type UserManagementConfig = {
   allowEmailChange: boolean;
 };
 
+export type OwnerControlSettings = {
+  ownerName: string;
+  serviceName: string;
+  ownerEmail: string;
+  ownerPhone: string;
+  whatsappNumber: string;
+  paymentAccountTitle: string;
+  paymentAccountNumber: string;
+  paymentInstructions: string;
+  adminAccessCode: string;
+};
+
 export type SuperAdminSettings = {
   website: WebsiteSettings;
+  ownerControl: OwnerControlSettings;
   auth: AuthIntegrationConfig;
   database: DatabaseIntegrationConfig;
   api: ApiIntegrationConfig;
@@ -79,4 +100,20 @@ export type SuperAdminSettings = {
   firebase: FirebaseIntegrationConfig;
   userManagement: UserManagementConfig;
   roles: RoleDefinition[];
+};
+
+export type PurchaseProofStatus = "pending" | "approved" | "rejected";
+
+export type PurchaseProofRecord = {
+  id: string;
+  createdAt: string;
+  updatedAt: string;
+  status: PurchaseProofStatus;
+  payerName: string;
+  whatsappNumber: string;
+  transactionReference: string;
+  amountPaid: string;
+  planName: string;
+  screenshotUrl: string;
+  ownerNote: string;
 };

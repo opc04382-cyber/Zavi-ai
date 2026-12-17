@@ -59,7 +59,7 @@ function OwnershipDetailRow({
 }
 
 const ownershipDetails: OwnershipDetailRowProps[] = [
-  { rowClassName: "pr-5 pt-5", term: "Edition", value: "FAIZAN Gen 3" },
+  { rowClassName: "pr-5 pt-5", term: "Edition", value: "Faizan Service Gen 3" },
   {
     rowClassName:
       "[border-right-width:calc(1px_*_var(--tw-divide-x-reverse))] [border-left-width:calc(1px_*_calc(1_-_var(--tw-divide-x-reverse)))] pt-5 px-5 border-[rgba(255,255,255,0.1)]",
@@ -94,7 +94,7 @@ const whatYouOwnFeatures: LifetimeOwnershipFeatureProps[] = [
 const aiFuelPlanFeatures: LifetimeOwnershipFeatureProps[] = [
   {
     itemClassName: "flex [display:flex] items-start gap-3",
-    label: "FAIZAN Cloud included at no cost",
+    label: "Faizan Service Cloud included at no cost",
   },
   {
     itemClassName:
@@ -134,7 +134,8 @@ export function LifetimePlan() {
                   One payment, and the software is yours.
                 </p>
                 <p className="text-gray-400 mt-2 max-w-md text-[15px] font-medium leading-relaxed text-[rgb(156_163_175/var(--tw-text-opacity,1))] [text-wrap-style:balance] mx-auto min-[1024px]:max-w-lg min-[1024px]:mx-0 min-[640px]:text-base/6">
-                  Run the AI on your own API keys, or use FAIZAN Cloud for free.
+                  Run the AI on your own API keys, or use Faizan Service Cloud
+                  for free.
                 </p>
                 <dl
                   className="divide-x [border-top-width:1px] mt-10 hidden max-w-lg grid-cols-[repeat(3,minmax(0px,1fr))] text-left mx-auto border-[rgba(255,255,255,0.1)] min-[1024px]:mx-0 min-[640px]:grid"
@@ -193,8 +194,8 @@ export function LifetimePlan() {
                       100% free. No payment required.
                     </p>
                     <div className="mt-5 min-[640px]:mt-7 min-[1024px]:mt-[clamp(1.25rem,2.8vh,2rem)]">
-                      <button
-                        aria-disabled="false"
+                      <a
+                        href="#download"
                         className="lt-btn group relative flex items-center justify-between w-full rounded-2xl pr-1.5 pl-7 [position:relative] [display:flex] [width:100%] [align-items:center] [justify-content:space-between] py-1.5 [border-radius:1rem] overflow-hidden focus-visible:rounded-md"
                       >
                         <span className="text-white font-bold pr-2 text-[16px] [font-weight:700] uppercase leading-tight tracking-wide text-[rgb(255_255_255/var(--tw-text-opacity,1))]">
@@ -216,7 +217,7 @@ export function LifetimePlan() {
                             <use href={drawing("svg/graphic.svg#i")} />
                           </svg>
                         </div>
-                      </button>
+                      </a>
                     </div>
                     <div
                       aria-hidden="true"
@@ -347,7 +348,7 @@ export function LifetimePlan() {
                 <div className="min-w-0 [min-width:0px]">
                   <div className="flex flex-wrap items-center [display:flex] [flex-wrap:wrap] [align-items:center] gap-x-3 gap-y-2">
                     <h3 className="font-bold text-white tracking-tight text-[1.25rem] [font-weight:700] leading-7 [letter-spacing:-0.025em] text-[rgb(255_255_255/var(--tw-text-opacity,1))] min-[640px]:text-2xl/8">
-                      FAIZAN Cloud
+                      Faizan Service Cloud
                     </h3>
                     <span className="rounded-full border text-[12px] text-gray-300 [font-size:12px] font-semibold text-[rgb(209_213_219/var(--tw-text-opacity,1))] py-0.5 px-2.5 [border-width:1px] border-[rgba(255,255,255,0.15)] rounded-[9999px] focus-visible:rounded-md">
                       Optional add-on
@@ -363,7 +364,7 @@ export function LifetimePlan() {
               </div>
               <a
                 className="group items-center justify-between gap-4 w-full border transition-colors inline-flex [width:100%] shrink-0 [align-items:center] [justify-content:space-between] bg-[rgba(255,255,255,0.06)] pr-1 pl-5 py-1 [border-width:1px] border-[rgba(255,255,255,0.15)] rounded-xl [gap:1rem] min-[768px]:w-auto focus-visible:rounded-md hover:bg-[rgba(255,255,255,0.1)] hover:border-[rgba(255,255,255,0.25)]"
-                href="https://stonicai.com/cloud"
+                href="#download"
               >
                 <span className="text-white font-bold tracking-tight text-[14px] [font-weight:700] uppercase [letter-spacing:-0.025em] text-[rgb(255_255_255/var(--tw-text-opacity,1))]">
                   {pricingConfig.secondaryCta}
@@ -394,7 +395,7 @@ export function LifetimePlan() {
             }
             <a
               className="text-gray-400 hover:text-white text-[rgb(156_163_175/var(--tw-text-opacity,1))] underline underline-offset-2 hover:text-[rgb(255_255_255/var(--tw-text-opacity,1))]"
-              href="https://stonicai.com/terms#licence"
+              href="#contact"
             >
               Full terms
             </a>

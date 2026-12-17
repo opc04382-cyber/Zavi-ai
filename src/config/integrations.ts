@@ -5,10 +5,22 @@ export const SUPER_ADMIN_SETTINGS_STORAGE_KEY =
 
 export const defaultSuperAdminSettings: SuperAdminSettings = {
   website: {
-    brandName: "FAIZAN",
-    applicationName: "FAIZAN",
-    supportEmail: "support@faizan.ai",
+    brandName: "Faizan Service",
+    applicationName: "Faizan Service",
+    supportEmail: "support@faizanservice.com",
     allowPublicRegistration: false,
+  },
+  ownerControl: {
+    ownerName: "Faizan Rajak",
+    serviceName: "Faizan Service",
+    ownerEmail: "owner@faizanservice.com",
+    ownerPhone: "+92-300-0000000",
+    whatsappNumber: "+92-300-0000000",
+    paymentAccountTitle: "Faizan Rajak",
+    paymentAccountNumber: "0000-0000000-0",
+    paymentInstructions:
+      "Payment bhejne ke baad screenshot/proof submit karein. Verification ke baad access activate kiya jayega.",
+    adminAccessCode: "faizan-admin-2026",
   },
   auth: {
     mode: "disconnected",
@@ -20,11 +32,12 @@ export const defaultSuperAdminSettings: SuperAdminSettings = {
     allowPasswordReset: false,
   },
   database: {
-    mode: "disconnected",
-    provider: "none",
-    connectionLabel: "",
+    mode: "custom",
+    provider: "browser-local",
+    connectionLabel: "Faizan Service Browser Database",
+    persistenceKey: "faizan.super-admin.db.settings.v1",
     notes:
-      "No active database is connected. Connect your own backend before enabling data persistence.",
+      "Step 4 active: persistent browser database is connected as the default storage layer. Replace with your external backend when ready.",
   },
   api: {
     mode: "disconnected",
